@@ -8,3 +8,10 @@
 **Application Design Highlights:**
 * Rails App that uses JS for several major front end features
 * To avoid significant performance issues, Twentiments regulrarly queries the Indico and Twitter API's for tweet and user bio updates.  Users view a cached version of this data.  The database is updated using two Rakefiles that run automatically using Heroku's scheduler module.
+
+**Other Notes**
+* Appropriate Twitter linking in Ruby accomplished using twitter-text gem
+* Appropriate Twitter linking in JS accomplished using jQuery Twitter Autolink library
+* Front-end Framework:  Materialize CSS
+* App hosting:  Heroku
+* DB Engine: PostgreSQL

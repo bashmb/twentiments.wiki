@@ -1,4 +1,4 @@
-**Twentiments integrates the Twitter and Indico Sentiment Analysis APIs to provide a unified platform for viewing the present disposition of anybody who tweets.**
+**Twentiments integrates the Twitter and Indico Sentiment Analysis APIs to provide a unified platform for viewing the present and recent disposition of anybody who tweets.**
 
 **User Features Include:**
 * View mood of all registered friends at a glance

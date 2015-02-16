@@ -1,10 +1,10 @@
-Twentiments integrates the Twitter and Indico Sentiment Analysis APIs to provide a unified platform for viewing the present disposition of anybody who tweets.
+**Twentiments integrates the Twitter and Indico Sentiment Analysis APIs to provide a unified platform for viewing the present disposition of anybody who tweets.**
 
-User Features Include:
+**User Features Include:**
 * View mood of all registered friends at a glance
 * Drill down to view a single friend's info including Twitter profile description and Tweet Text/Sentimement Analylsis Mood of last ten tweets.
 * Compare two Friend's last ten tweets using a single chart
 
-Application Design Highlights:
+**Application Design Highlights:**
 * Rails App that uses JS for several major front end features
 * To avoid significant performance issues, Twentiments regulrarly queries the Indico and Twitter API's for tweet and user bio updates.  Users view a cached version of this data.  The database is updated using two Rakefiles that run automatically using Heroku's scheduler module.
